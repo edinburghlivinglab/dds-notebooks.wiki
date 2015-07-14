@@ -8,6 +8,7 @@ Example data:
 
 * density of businesses vs residential
 * traffic accidents
+* transport options
 * air quality
 * reviews e.g. from Yelp, Foursquare etc
 * subjective questionnaire data
